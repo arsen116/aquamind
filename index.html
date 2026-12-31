@@ -4,8 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Faradaneh·Kazakhstan — Балық жемінің калькуляторы</title>
-<meta name="description" content="Faradaneh кестелері бойынша балыққа қажетті жем мөлшерін, түйіршік өлшемін және азықтандыру жиілігін есептеңіз.">
+<title>Faradaneh-Kazakhstan</title>
+<meta name="description" content="Балықтың түрі, саны, салмағы мен су температурасы бойынша тәуліктік жем мөлшерін есептеңіз.">
+<meta property="og:title" content="Faradaneh-Kazakhstan">
+<meta property="og:site_name" content="Faradaneh-Kazakhstan">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="kk_KZ">
+<meta property="og:url" content="https://arsen116.github.io/aquamind/">
+<meta property="og:description" content="Балықтың түрі, саны, салмағы мен су температурасы бойынша тәуліктік жем мөлшерін есептеңіз.">
+<meta property="og:image" content="https://arsen116.github.io/aquamind/faradaneh-share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faradaneh-Kazakhstan — Балық жемінің калькуляторы">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Faradaneh-Kazakhstan">
+<meta name="twitter:description" content="Балықтың түрі, саны, салмағы мен су температурасы бойынша тәуліктік жем мөлшерін есептеңіз.">
+<meta name="twitter:image" content="https://arsen116.github.io/aquamind/faradaneh-share.jpg">
+<meta name="twitter:image:alt" content="Faradaneh-Kazakhstan — Балық жемінің калькуляторы">
 <script>try{if(localStorage.getItem('af3.theme')==='"dark"')document.documentElement.dataset.theme='dark'}catch{}</script>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IHgxPSIwIiB5MT0iMCIgeDI9Ii42IiB5Mj0iMSIgaWQ9ImEiPjxzdG9wIHN0b3AtY29sb3I9IiMxOGQ0ZGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMDcwZTgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2EpIiBkPSJNMyAyNUMwIDExIDE0IDEgMjYgM2M4IDEgMTUgNyAxNyAxNC05LTctMTgtNS0yNC0xQzEzIDIwIDEwIDI1IDMgMjVaIi8+PHBhdGggZmlsbD0iIzA1NzFlMyIgZD0iTTUgMzBjMTAgMCAxNS0xNCAyNy0xNCA1IDAgOSAyIDEzIDYtNCA2LTEwIDgtMTUgOC02IDAtMTEtNC0xNC0zIDMgMiA2IDYgMTIgNyA1IDEgMTAgMCAxNS00LTMgOS0xMSAxNS0yMSAxNUMxNCA0NCA3IDM5IDUgMzBaIi8+PGNpcmNsZSBjeD0iMzYiIGN5PSIyMS43IiByPSIyIiBmaWxsPSJ3aGl0ZSIvPjxwYXRoIGZpbGw9IiMwMmJmZDIiIGQ9Ik01IDMwYzYgMCAxMC00IDE0LTcgMCAwLTMgNiA0IDEyLTYtNC0xMy0xLTE4LTVaIi8+PC9zdmc+">
 <style>/* cyrillic-ext */
@@ -1116,7 +1132,7 @@ function toast(msg){
 function shell(){
  $('toast').hidden=true;
  document.documentElement.lang=lang;
- document.title='Faradaneh·Kazakhstan — '+q('Жем калькуляторы','Калькулятор корма');
+ document.title='Faradaneh-Kazakhstan';
  $('nav').innerHTML=[['calc','calc',q('Калькулятор','Калькулятор')],['catalog','book',q('Жем каталогы','Каталог кормов')],['history','history',q('Есеп тарихы','История')]].map(([key,ic,label])=>`<button data-page="${key}" ${page===key?'aria-current="page"':''}>${icon(ic,19)}<span>${label}</span></button>`).join('');
  $('tools').innerHTML=`<div class="lang">${icon('globe',18)}${q('ҚАЗ','РУС','EN')}${icon('down',15)}<select aria-label="${q('Тіл','Язык')}" id="language"><option value="kk">Қазақша</option><option value="ru">Русский</option><option value="en">English</option></select></div>
  <div class="mode" role="group" aria-label="${q('Көрініс','Оформление','Theme')}">
